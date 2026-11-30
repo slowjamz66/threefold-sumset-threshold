@@ -110,3 +110,11 @@ The first script generates the diameter table and counts all four-element subset
 The second script starts from the differences of all pairs of the 20 linear forms. It constructs the 20 distinct planes meeting the open cone, determines their generic sizes (five planes give 16, fifteen give 19), and intersects every pair. Without imposing any diameter cutoff, it recovers exactly the same 37 exceptional primitive shapes as the first script. [Independent collision-plane check](check_planes.py)
 
 This is an AI-assisted mathematical note with exact, reproducible finite checks.
+
+## Citation
+
+slowjamz66 (2026). *The sharp threshold for threefold sumsets of four-element sets*. Version 1.0.0. [GitHub release](https://github.com/slowjamz66/threefold-sumset-threshold/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff) · [Original Lean proof](https://github.com/slowjamz66/threefold-sumset-threshold/commit/3aa6bce3c293240728aeb44251e50930eefc0125)
+
+## License and attribution
+
+The project's Lean sources, Python verifiers, and build configuration are available under the [MIT License](LICENSE). The proof text and tables in this README are licensed by slowjamz66 under [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt). When sharing or adapting the text, credit slowjamz66, link to the source and license, and indicate any changes.

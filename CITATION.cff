@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Please cite this version if you use the proof or verification code."
+type: software
+title: "The sharp threshold for threefold sumsets of four-element sets"
+authors:
+  - name: "slowjamz66"
+    website: "https://github.com/slowjamz66"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-30"
+repository-code: "https://github.com/slowjamz66/threefold-sumset-threshold"
+url: "https://github.com/slowjamz66/threefold-sumset-threshold/releases/tag/v1.0.0"
+abstract: "A Lean 4 proof of q₀(3,4) = 16 for Question 1 in Section 5.2 of Awan, Miller, Nguyen, Senger and Wong (arXiv:2611.07303). At every interval length q ≥ 16, the threefold sumset sizes 20, 19 and 16 each occur more frequently than any other size. The ordering fails at q = 15."
+keywords:
+  - "additive combinatorics"
+  - "threefold sumsets"
+  - "sumset cardinalities"
+  - "frequency of sumset sizes"
+  - "formal verification"
+  - "Lean 4"
+references:
+  - type: article
+    title: "Gaps in the Most Frequent Sizes of Integer Sumsets"
+    authors:
+      - family-names: "Awan"
+        given-names: "Saad A."
+      - family-names: "Miller"
+        given-names: "Steven J."
+      - family-names: "Nguyen"
+        given-names: "Linh"
+      - family-names: "Senger"
+        given-names: "Steven"
+      - family-names: "Wong"
+        given-names: "Elvis"
+    url: "https://arxiv.org/abs/2611.07303"
+    year: 2026
