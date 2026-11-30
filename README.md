@@ -110,3 +110,7 @@ The first script generates the diameter table and counts all four-element subset
 The second script starts from the differences of all pairs of the 20 linear forms. It constructs the 20 distinct planes meeting the open cone, determines their generic sizes (five planes give 16, fifteen give 19), and intersects every pair. Without imposing any diameter cutoff, it recovers exactly the same 37 exceptional primitive shapes as the first script. [Independent collision-plane check](check_planes.py)
 
 This is an AI-assisted mathematical note with exact, reproducible finite checks.
+
+## Finite-path packing–broadcast threshold
+
+The repository also contains the Lean proof that the finite-path packing–broadcast threshold is 12, with explicit witnesses for every smaller positive value. [Proof and verification commands](PackingDomatic/README.md)

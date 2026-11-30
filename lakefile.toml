@@ -1,6 +1,6 @@
 name = "sumset_threshold"
 version = "1.0.0"
-defaultTargets = ["SumsetThreshold"]
+defaultTargets = ["SumsetThreshold", "PackingDomatic"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,12 @@ rev = "v4.28.0"
 
 [[lean_lib]]
 name = "SumsetThreshold"
+
+[[lean_lib]]
+name = "PackingDomatic"
+needs = ["pathWitnessData"]
+
+[[input_file]]
+name = "pathWitnessData"
+path = "PackingDomatic/witnesses.json"
+text = true
