@@ -81,6 +81,21 @@ $$
 
 The strict comparison is exact: $278\cdot252-239\cdot289=985$. At 16 the smallest target count is 166 and the largest competitor is 124. At 15, size 18 beats size 20 by 106 to 92. This proves the theorem. $\square$
 
+## Lean 4 formal verification
+
+The theorem `SumsetThreshold.sharp_threshold` proves, for every natural number $Q$, that dominance holds at every $q\ge Q$ if and only if $16\le Q$. Here the frequency is the cardinality of a filter of the four-element subsets of $\{1,\ldots,q\}$. The three summands range independently over each subset. The boundary theorem certifies $F_{15}(20)=92$ and $F_{15}(18)=106$. [Theorem statements](SumsetThreshold.lean) · [Definitions](SumsetThreshold/FourSets.lean)
+
+The formal proof follows the collision-plane and primitive-ray argument above. It proves a bijection from the ray parameters to the actual subsets. For the monotonicity step it proves the cross-multiplied inequality over natural numbers using the first difference of the ray weight. Lean's kernel evaluates the finite certificates. [Collision geometry](SumsetThreshold/Geometry.lean) · [Ray weights](SumsetThreshold/Weights.lean) · [Frequency bounds](SumsetThreshold/RayCounts.lean) · [Counting bijection](SumsetThreshold/Counting.lean)
+
+With Elan installed, run these commands in the repository root. The project pins Lean 4.28.0 and the mathlib revision.
+
+~~~sh
+lake exe cache get Mathlib/Tactic.lean Mathlib/Data/Int/GCD.lean Mathlib/Data/Finset/Sort.lean Mathlib/Data/Finset/Powerset.lean Mathlib/Algebra/BigOperators/Group/Finset/Sigma.lean
+lake --wfail build
+lake env leanchecker -v SumsetThreshold
+printf 'import SumsetThreshold\n#print axioms SumsetThreshold.sharp_threshold\n' | lake env lean --stdin
+~~~
+
 ## Reproduce the finite calculations
 
 Using Python 3.9 or newer, run the following commands from the repository root. Both scripts use only the standard library.
